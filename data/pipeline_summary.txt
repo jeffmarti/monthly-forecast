@@ -1,4 +1,4 @@
-Pipeline run:      2026-12-07 15:58 PST
+Pipeline run:      2026-12-08 14:02 PST
 Water year:        2027
 Stations fetched:  127/127
 Months present:    OCT, NOV, DEC, JAN, FEB, MAR, APR, MAY, JUN, JUL, AUG, SEP
