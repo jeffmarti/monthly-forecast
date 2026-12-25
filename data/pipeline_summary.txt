@@ -1,7 +1,7 @@
-Pipeline run:      2026-12-24 09:28 PST
+Pipeline run:      2026-12-25 09:22 PST
 Water year:        2027
-Stations fetched:  119/127
+Stations fetched:  123/127
 Months present:    OCT, NOV, DEC, JAN, FEB, MAR, APR, MAY, JUN, JUL, AUG, SEP
 Observed months:   OCT, NOV, DEC
 Forecast months:   JAN, FEB, MAR, APR, MAY, JUN, JUL, AUG, SEP
-Failed stations:   MROW1, SRMW1, MFNW1, LSDW1, ANAW1, CIYW1, MSRW1, KACW1
+Failed stations:   STHW1, ARLW1, BUMW1, MYDW1
